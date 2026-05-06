@@ -1,0 +1,11 @@
+data:
+  raw_data_path: "data/sms.csv"
+  processed_data_path: "artifacts/processed.csv"
+model:
+  type: "naive_bayes"
+  save_path: "models/model.pkl"
+  vectorizer_path: "models/vectorizer.pkl"
+training:
+  test_size: 0.2
+  random_state: 42
+  max_features: 3000
